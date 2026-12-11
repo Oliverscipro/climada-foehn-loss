@@ -1,0 +1,11 @@
+# Model data (large, not shared)
+*.nc
+*.grib2
+*.grib
+*.idx
+
+# Local working copy in Spanish
+CLIMADA_foehn_20250604.ipynb
+
+.ipynb_checkpoints/
+__pycache__/
